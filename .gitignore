@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+venv/
+.venv/
+*.log
+
+# The extracted plain-CSV copy is regenerable from the .gz -- don't commit it
+results/20b_all_raw_results.csv
